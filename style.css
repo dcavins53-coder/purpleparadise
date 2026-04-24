@@ -1,0 +1,74 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: black 
+    color: purple;
+    margin: 0;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+header {
+    background-color: purple; 
+    color:black;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+header h1 {
+    margin: 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+main {
+    flex: 1; 
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: purple;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: black;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+
+.destination-list {
+    list-style: none; 
+    padding: 0;
+}
+
+.destination-list li {
+    background: purple;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-left: 5px solid #2c3e50;
+    transition: transform 0.2s ease;
+}
+
+.destination-list li:hover {
+    transform: translateX(10px); 
+    background-color: purple
+}
+
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: purple;
+}
+
+img {
+  max-width: 50%;
+  height: auto;
+  object-fit: cover; 
+}
