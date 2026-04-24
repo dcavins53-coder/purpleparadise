@@ -1,7 +1,7 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: black 
-    color: purple;
+    background-color: black; 
+    color: #e0e0e0; 
     margin: 0;
     line-height: 1.6;
     display: flex;
@@ -9,10 +9,9 @@ body {
     min-height: 100vh;
 }
 
-
 header {
     background-color: purple; 
-    color:black;
+    color: black;
     text-align: center;
     padding: 2rem 0;
 }
@@ -23,23 +22,22 @@ header h1 {
     text-transform: uppercase;
 }
 
-
 main {
     flex: 1; 
     max-width: 600px;
     margin: 20px auto;
     padding: 20px;
-    background: purple;
+    background: #fdfdfd;
     border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    color: black
 }
 
 h2 {
-    color: black;
-    border-bottom: 2px solid #eee;
+    color: purple;
+    border-bottom: 2px solid purple;
     padding-bottom: 10px;
 }
-
 
 .destination-list {
     list-style: none; 
@@ -47,18 +45,18 @@ h2 {
 }
 
 .destination-list li {
-    background: purple;
+    background: #eee;
+    color: black;
     margin: 10px 0;
     padding: 12px 15px;
-    border-left: 5px solid #2c3e50;
+    border-left: 5px solid purple;
     transition: transform 0.2s ease;
 }
 
 .destination-list li:hover {
     transform: translateX(10px); 
-    background-color: purple
+    background-color: #e0b0ff; 
 }
-
 
 footer {
     text-align: center;
@@ -68,7 +66,9 @@ footer {
 }
 
 img {
-  max-width: 50%;
-  height: auto;
-  object-fit: cover; 
+    max-width: 50%;
+    height: auto;
+    display: block; 
+    margin: 10px auto;
+    border-radius: 4px;
 }
